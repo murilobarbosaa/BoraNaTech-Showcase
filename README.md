@@ -8,7 +8,7 @@
 
 **Bora na Tech** is a Brazilian career platform for people getting into tech and people already in it who want the next step. It puts learning roadmaps, AI reviews of resume, LinkedIn and GitHub, mock interviews and a matched job feed in one place, with a free plan and a paid one.
 
-It runs in production with real users, real payments and real incidents. The source code is private, so this repository shows what it does and how it is built. **I am happy to walk through the code in an interview.**
+It runs in production with real users, real payments and real incidents. The source code is private and stays private, so this repository shows what the product does and how it is built. **In an interview, I can give a live demo and talk through the architecture, the trade-offs and the decisions behind it.**
 
 <table>
   <tr>
@@ -150,7 +150,7 @@ I build it with **Ana Júlia Moura**, co-founder and CEO, who leads the business
 ---
 
 <p align="center">
-  <b>Want to see how something here works?</b><br>
+  <b>Want a live demo, or the story behind one of these decisions?</b><br>
   <a href="https://www.linkedin.com/in/murilocardoso-dev">LinkedIn</a> · <a href="mailto:murilobarbosa2811@gmail.com">murilobarbosa2811@gmail.com</a> · <a href="https://www.boranatech.com.br">boranatech.com.br</a>
 </p>
 
